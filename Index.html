@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Video Website</title>
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;margin:0;padding:0;background:#f5f7fa;color:#222}
+    header{background:#0066ff;color:#fff;padding:25px;text-align:center}
+    header h1{margin:0;font-size:28px}
+    nav{margin-top:10px}
+    nav a{color:#fff;margin:0 10px;text-decoration:none}
+    .container{max-width:900px;margin:20px auto;padding:0 20px}
+    .card{background:#fff;padding:20px;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.1);margin-bottom:20px}
+    footer{text-align:center;padding:20px;background:#eee;color:#444;font-size:14px}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to My AI Video Website</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#videos">Videos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="about" class="card">
+      <h2>About Me</h2>
+      <p>यह मेरी पहली वेबसाइट है जो GitHub Pages से बनी है। यहाँ पर मैं AI, कार, फिटनेस और मोटिवेशन से जुड़े वीडियो डालूँगा।</p>
+    </section>
+
+    <section id="videos" class="card">
+      <h2>My Videos</h2>
+      <p>यहाँ अपने YouTube चैनल या वीडियो के लिंक डालो।</p>
+      <ul>
+        <li><a href="https://youtube.com" target="_blank">My YouTube Channel</a></li>
+      </ul>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <p>Email: yourname@example.com</p>
+      <p>Instagram: @yourprofile</p>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> - AI Video Website
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
